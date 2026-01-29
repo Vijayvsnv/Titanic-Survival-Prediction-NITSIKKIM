@@ -1,0 +1,5 @@
+{
+    "model_name": "titanic_survival_model",
+    "metric": 0.8667,
+    "version": "v5"
+}
